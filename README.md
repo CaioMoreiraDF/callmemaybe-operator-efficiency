@@ -55,7 +55,6 @@ Python (Pandas, NumPy, SciPy, Matplotlib), Jupyter Notebook, Tableau Public.
 git clone https://github.com/CaioMoreiraDF/callmemaybe-operator-efficiency.git
 cd callmemaybe-operator-efficiency
 pip install -r requirements.txt
-# colocar os arquivos brutos em data/raw/ (ver data/README.md)
 jupyter notebook notebooks/02_implementacao.ipynb
 ```
 
