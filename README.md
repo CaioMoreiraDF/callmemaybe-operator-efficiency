@@ -30,6 +30,9 @@ A CallMeMaybe é um serviço de telefonia virtual para organizações com grande
 - **Classificação:** cortes relativos (P75 em perdidas e espera, P25 em chamadas efetuadas por dia) e núcleo prioritário com cortes P90/P10.
 - **Testes estatísticos:** correlação de Spearman, Kruskal-Wallis com Mann-Whitney e correção de Bonferroni, e qui-quadrado (distribuições muito assimétricas).
 - **Dashboard no Tableau Public** com filtros por plano, cliente e classificação.
+![Dashboard](Images/Visao_geral_dashboard.png)
+![Dashboard](Images/Operadores_dashboard.png)
+
 
 ## Resultados
 
