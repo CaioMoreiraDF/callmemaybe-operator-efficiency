@@ -2,7 +2,7 @@
 
 Dados do projeto final do bootcamp de Análise de Dados da TripleTen (caso CallMeMaybe).
 
-**Arquivos brutos esperados em `data/raw/`** (não incluídos no repositório):
+**Arquivos brutos em `data/raw/`** (dataset do bootcamp de Análise de Dados da TripleTen):
 - `telecom_dataset_new.csv`
 - `telecom_clients.csv`
 
